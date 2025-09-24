@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculadora de Pegada de Carbono</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Calculadora de Pegada de Carbono Pessoal</h1>
+      <p>Descubra seu impacto ambiental e como reduzir sua pegada.</p>
+    </header>
+
+    <form id="carbon-form">
+      <fieldset>
+        <legend>Transporte</legend>
+        <label>
+          Quilômetros rodados por dia de carro:
+          <input type="number" id="car-km" min="0" value="0" />
+        </label>
+        <label>
+          Quilômetros rodados por dia de ônibus:
+          <input type="number" id="bus-km" min="0" value="0" />
+        </label>
+        <label>
+          Quilômetros rodados por dia de bicicleta/andando:
+          <input type="number" id="walk-km" min="0" value="0" />
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Energia elétrica</legend>
+        <label>
+          Consumo mensal de energia (kWh):
+          <input type="number" id="electricity" min="0" value="0" />
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Alimentação</legend>
+        <label>
+          Número de refeições por semana com carne vermelha:
+          <input type="number" id="meat-meals" min="0" max="21" value="0" />
+        </label>
+      </fieldset>
+
+      <button type="submit">Calcular Pegada</button>
+    </form>
+
+    <section id="result" class="hidden">
+      <h2>Seu Resultado</h2>
+      <div id="carbon-result"></div>
+      <div id="carbon-message"></div>
+    </section>
+
+    <footer>
+      <p>Feito por:© Ryan Breno Dias Alves
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
